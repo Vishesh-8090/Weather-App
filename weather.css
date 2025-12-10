@@ -10,79 +10,112 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+  background: #222; /* A neutral background for the page */
 }
 
 .container {
+  /* Responsive width with a max size */
+  width: 90vw;
+  max-width: 470px; 
+  background: linear-gradient(135deg, #007991, #78ffd6);
+  color: #fff;
+  padding: 2rem;
+  border-radius: 2rem;
+  text-align: center;
+}
+
+.search {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  background: linear-gradient(45deg,#007991,#78ffd6);
-  width: 50vh;
-  border-radius: 5rem;
-
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 2rem;
 }
 
-#searchbtn{
-    height: 4vh;
-    width: 4vh;
-    border-radius: 50%;
-    border: none;
+#searchbox {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  color: #555;
+  padding: 0.75rem 1.5rem;
+  height: 3.5rem;
+  border-radius: 2rem;
+  flex: 1;
+  margin-right: 1rem;
+  font-size: 1.1rem;
 }
 
-#searchicon{
-    height: 1.5vh;
-    width: 1.5vh;
-    cursor: pointer;
-
+#searchbtn {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 3.5rem;
+  height: 3.5rem;
+  cursor: pointer;
+  flex-shrink: 0; /* Prevents the button from shrinking */
 }
 
-#searchbox{
+#searchicon {
+  width: 1.25rem;
+}
 
-    height: 4vh;
-    border-radius: 5rem;
-    border: none;
+#icon {
+    width: 170px;
     margin-top: 1rem;
-    
 }
 
-.info{
+.temp {
+  font-size: 4.5rem;
+  font-weight: 500;
+}
+
+.cityname {
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+.desc {
+    text-transform: capitalize;
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.extraDetails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+
+.details {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
+    text-align: left;
 }
 
-.extraDetails{
-    display: flex;
-    flex-direction: row;
-    gap: 5rem;
-    margin-top: 2rem;
+.details img {
+    width: 40px;
+    margin-right: 10px;
 }
 
-.temp{
-    font-size: 5rem;
-    font-weight: bold;
-}
-.desc{
-    color: aliceblue;
-    font-weight: bold;
+.details p {
+    font-size: 1rem;
 }
 
-#wind{
-    margin-right: 1rem;
-    margin-bottom: 1rem;
-    font-weight: bold;
-
-}
-
-#speed{
-    font-weight: bold;
-}
-
-#humidity{
-    font-weight: bold;
-}
-
-#percentage{
-    font-weight: bold;
+/* Media Query for smaller screens */
+@media (max-width: 400px) {
+    .temp {
+        font-size: 3.5rem;
+    }
+    .cityname {
+        font-size: 2rem;
+    }
+    .extraDetails {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
 }
